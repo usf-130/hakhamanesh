@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>شرکت تابلو سازی | قالب مینیمال</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- CSS کامپایل شده‌ی Tailwind -->
+  <link rel="stylesheet" href="./css/main.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+</head>
+<body class="min-h-screen">
+
+<!-- ناوبار -->
+<header>
+  <!-- TOPBAR -->
+  <div class="bg-[#124453] text-slate-50 text-[11px]">
+    <div class="page-container py-1.5 flex items-center justify-between gap-3">
+      <!-- راست: شماره موبایل -->
+      <div class="flex items-center gap-2">
+        <span class="inline-flex items-center justify-center">
+          <svg class="w-4 h-4 text-slate-100"
+               viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.5">
+            <rect x="8" y="2" width="8" height="20" rx="2" ry="2"></rect>
+            <circle cx="12" cy="18" r="0.8"></circle>
+          </svg>
+        </span>
+        <a href="tel:+989123456789" class="hover:underline">
+          ۰۹۱۲ ۳۴۵ ۶۷۸۹
+        </a>
+      </div>
+
+      <!-- چپ: شبکه‌های اجتماعی -->
+      <div class="flex items-center gap-3">
+        <span class="text-[10px] opacity-80">ما را دنبال کنید:</span>
+        <div class="flex items-center gap-2">
+          <!-- اینستاگرام -->
+          <a href="#"
+             aria-label="اینستاگرام هخامنش"
+             class="w-6 h-6 rounded-full border border-slate-100/70 flex items-center justify-center hover:bg-white/15 transition">
+            <svg class="w-3.5 h-3.5 text-slate-100"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.4">
+              <rect x="4" y="4" width="16" height="16" rx="4" ry="4"></rect>
+              <circle cx="12" cy="12" r="3.3"></circle>
+              <circle cx="17" cy="7" r="0.9" fill="currentColor"></circle>
+            </svg>
+          </a>
+
+          <!-- تلگرام -->
+          <a href="#"
+             aria-label="تلگرام هخامنش"
+             class="w-6 h-6 rounded-full border border-slate-100/70 flex items-center justify-center hover:bg-white/15 transition">
+            <svg class="w-3.5 h-3.5 text-slate-100"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.4">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M4 12L19.5 4.5c.5-.25 1 .25.85.78L17 19.5c-.14.53-.8.72-1.2.35l-4.1-3.8-2.4 1.9c-.4.33-.99.14-1.14-.36l-.8-3.1-2.8-1.99c-.46-.32-.4-1.03.1-1.29Z" />
+            </svg>
+          </a>
+
+          <!-- واتساپ -->
+          <a href="#"
+             aria-label="واتساپ هخامنش"
+             class="w-6 h-6 rounded-full border border-slate-100/70 flex items-center justify-center hover:bg-white/15 transition">
+            <svg class="w-3.5 h-3.5 text-slate-100"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.4">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M6.5 19.5 7 17.2A7 7 0 1 1 12 19a7.1 7.1 0 0 1-2.2-.36L6.5 19.5Z" />
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M9.4 9.6c.2-.3.3-.5.3-.8 0-.2 0-.3-.1-.5-.1-.16-.26-.27-.45-.3h-.4c-.2 0-.5.1-.7.3-.2.2-.6.6-.6 1.4s.6 1.6.7 1.7.9 1.4 2.2 2c1.1.4 1.3.4 1.5.4s.9-.09 1.2-.5c.2-.3.3-.6.3-.7 0-.1 0-.2-.1-.3l-.4-.3-.8-.5c-.1-.1-.3-.1-.4 0l-.4.5c-.1.1-.2.1-.3.1-.1-.1-.5-.2-1-0.7-.4-.4-.6-.8-.7-.9 0-.1 0-.2.1-.3l.3-.3Z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR (این یکی روی اسکرول فیکس می‌شود) -->
+  <div id="mainNav" class="nav-shell nav-floating-active">
+    <div class="page-container flex items-center justify-between py-3 gap-4">
+      <!-- لوگو + نام برند -->
+      <div class="flex items-center gap-2">
+        <div
+          class="w-9 h-9 rounded-md border border-brand/60 flex items-center justify-center text-[8px] leading-3 tracking-[0.20em] text-slate-900 dark:text-slate-50 bg-white/70 dark:bg-slate-900/80"
+        >
+          HXM<br />SIGN
+        </div>
+        <div class="flex flex-col">
+          <span class="text-sm md:text-[15px] font-semibold text-slate-900 dark:text-slate-50">
+            شرکت تابلو سازی هخامنش
+          </span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400">
+            طراحی و اجرای تابلوهای مدرن شهری
+          </span>
+        </div>
+      </div>
+
+      <!-- منوی دسکتاپ -->
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#hero" class="text-slate-700 dark:text-slate-200 hover:text-brand">
+          صفحه نخست
+        </a>
+        <a href="#about" class="text-slate-700 dark:text-slate-200 hover:text-brand">
+          درباره ما
+        </a>
+        <a href="#projects" class="text-slate-700 dark:text-slate-200 hover:text-brand">
+          پروژه‌ها
+        </a>
+        <a href="#blog" class="text-slate-700 dark:text-slate-200 hover:text-brand">
+          مقالات
+        </a>
+
+        <!-- منوی کشویی خدمات -->
+        <div class="relative group">
+          <button
+            type="button"
+            class="flex items-center gap-1 text-slate-700 dark:text-slate-200 hover:text-brand"
+          >
+            خدمات
+            <svg class="w-4 h-4 mt-[1px]"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M19.5 8.25 12 15.75 4.5 8.25" />
+            </svg>
+          </button>
+
+          <!-- زیرمنو -->
+          <div class="dropdown-panel">
+            <ul class="py-2 text-[12px]">
+              <li>
+                <a
+                  href="#service-chel"
+                  class="block px-3 py-1.5 text-slate-700 dark:text-slate-100 hover:bg-slate-100/80 dark:hover:bg-slate-700/80 rounded-md mx-1"
+                >
+                  تابلو چلنیوم
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#service-steel"
+                  class="block px-3 py-1.5 text-slate-700 dark:text-slate-100 hover:bg-slate-100/80 dark:hover:bg-slate-700/80 rounded-md mx-1"
+                >
+                  تابلو استیل
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#service-guide"
+                  class="block px-3 py-1.5 text-slate-700 dark:text-slate-100 hover:bg-slate-100/80 dark:hover:bg-slate-700/80 rounded-md mx-1"
+                >
+                  تابلو راهنما
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#service-worldmap"
+                  class="block px-3 py-1.5 text-slate-700 dark:text-slate-100 hover:bg-slate-100/80 dark:hover:bg-slate-700/80 rounded-md mx-1"
+                >
+                  تابلو نقشه جهان
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <a href="#contact" class="text-slate-700 dark:text-slate-200 hover:text-brand">
+          تماس با ما
+        </a>
+      </nav>
+
+      <!-- سوییچ تم + CTA + منوی موبایل -->
+      <div class="flex items-center gap-2">
+        <!-- دکمه تغییر تم -->
+        <button
+          id="themeToggle"
+          class="w-9 h-9 flex items-center justify-center rounded-full border border-slate-300 dark:border-slate-600 text-[16px] bg-white/80 dark:bg-slate-800 hover:border-brand hover:text-brand transition"
+          aria-label="تغییر تم"
+        >
+          <span class="inline dark:hidden">🌙</span>
+          <span class="hidden dark:inline">☀️</span>
+        </button>
+
+        <!-- CTA دسکتاپ -->
+        <a
+          href="#contact"
+          class="hidden sm:inline-block text-[12px] border border-brand/80 rounded-full px-4 py-1.5 bg-brand text-slate-900 hover:bg-brand-soft"
+        >
+          مشاوره تابلو
+        </a>
+
+        <!-- دکمه منوی موبایل -->
+        <button
+          id="mobileMenuToggle"
+          class="md:hidden w-9 h-9 flex items-center justify-center rounded-full border border-slate-300 dark:border-slate-600 bg-white/80 dark:bg-slate-800"
+          aria-label="باز کردن منو"
+        >
+          <svg class="w-5 h-5 text-slate-700 dark:text-slate-200"
+               viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+ 
+  <!-- منوی موبایل: اوورلی + پنل کشویی از راست -->
+   <!-- منوی موبایل: اوورلی + پنل کشویی از راست -->
+  <div
+    id="mobileMenu"
+    class="fixed inset-0 z-[80] bg-black/40 dark:bg-black/50 backdrop-blur-sm
+           opacity-0 pointer-events-none transition-opacity duration-200"
+  >
+    <!-- اینجا جهت رو LTR می‌ذاریم تا justify-end پنل رو ببرد سمت راست -->
+    <div class="w-full h-full flex justify-end" dir="ltr">
+      <div
+        id="mobileMenuPanel"
+        dir="rtl"
+        class="relative w-72 max-w-[80%] h-full
+               bg-white/75 dark:bg-slate-900/80
+               backdrop-blur-2xl
+               border-l border-slate-200/70 dark:border-slate-700/70
+               shadow-2xl shadow-slate-900/50
+               translate-x-full transition-transform duration-300 overflow-hidden"
+      >
+        <!-- افکت شیشه‌ای / گلاس -->
+        <div class="pointer-events-none absolute -top-16 -left-16 w-40 h-40 bg-emerald-400/18 rounded-full blur-3xl"></div>
+        <div class="pointer-events-none absolute bottom-[-48px] right-[-32px] w-40 h-40 bg-emerald-300/10 rounded-full blur-3xl"></div>
+
+        <!-- هدر پنل موبایل -->
+        <div class="relative flex items-center justify-between px-4 py-3 border-b border-slate-200/70 dark:border-slate-800/80">
+          <span class="text-xs font-semibold text-slate-800 dark:text-slate-100">
+            منوی هخامنش
+          </span>
+          <button id="mobileMenuClose" aria-label="بستن منو"
+                  class="w-8 h-8 flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 bg-white/60 dark:bg-slate-900/70 backdrop-blur">
+            <svg class="w-4 h-4 text-slate-700 dark:text-slate-200"
+                 viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- لینک‌های موبایل -->
+        <nav class="relative px-4 py-3 space-y-1 text-xs">
+          <a href="#hero" class="block py-1.5 text-slate-800 dark:text-slate-100 hover:text-brand">
+            صفحه نخست
+          </a>
+          <a href="#about" class="block py-1.5 text-slate-800 dark:text-slate-100 hover:text-brand">
+            درباره ما
+          </a>
+          <a href="#projects" class="block py-1.5 text-slate-800 dark:text-slate-100 hover:text-brand">
+            پروژه‌ها
+          </a>
+          <a href="#blog" class="block py-1.5 text-slate-800 dark:text-slate-100 hover:text-brand">
+            مقالات
+          </a>
+
+          <!-- بلوک خدمات با استایل جذاب‌تر -->
+          <div class="pt-3 mt-3 border-t border-slate-200/70 dark:border-slate-800/80">
+            <p class="text-[11px] font-semibold text-slate-700 dark:text-slate-200 mb-2 flex items-center gap-1.5">
+              <span class="inline-block w-1.5 h-1.5 rounded-full bg-brand"></span>
+              خدمات تابلو سازی
+            </p>
+
+            <div class="space-y-1.5">
+              <a href="#service-chel"
+                 class="flex items-center justify-between py-1.5 px-2 rounded-lg
+                        bg-slate-900/5 dark:bg-slate-100/5
+                        hover:bg-emerald-400/10 border border-transparent hover:border-emerald-300/60">
+                <span class="text-[11px] text-slate-800 dark:text-slate-100">
+                  تابلو چلنیوم
+                </span>
+                <span class="text-[10px] text-emerald-500">سردرب</span>
+              </a>
+
+              <a href="#service-steel"
+                 class="flex items-center justify-between py-1.5 px-2 rounded-lg
+                        bg-slate-900/5 dark:bg-slate-100/5
+                        hover:bg-emerald-400/10 border border-transparent hover:border-emerald-300/60">
+                <span class="text-[11px] text-slate-800 dark:text-slate-100">
+                  تابلو استیل
+                </span>
+                <span class="text-[10px] text-emerald-500">لوکس</span>
+              </a>
+
+              <a href="#service-guide"
+                 class="flex items-center justify-between py-1.5 px-2 rounded-lg
+                        bg-slate-900/5 dark:bg-slate-100/5
+                        hover:bg-emerald-400/10 border border-transparent hover:border-emerald-300/60">
+                <span class="text-[11px] text-slate-800 dark:text-slate-100">
+                  تابلو راهنما
+                </span>
+                <span class="text-[10px] text-emerald-500">فضای داخلی</span>
+              </a>
+
+              <a href="#service-worldmap"
+                 class="flex items-center justify-between py-1.5 px-2 rounded-lg
+                        bg-slate-900/5 dark:bg-slate-100/5
+                        hover:bg-emerald-400/10 border border-transparent hover:border-emerald-300/60">
+                <span class="text-[11px] text-slate-800 dark:text-slate-100">
+                  تابلو نقشه جهان
+                </span>
+                <span class="text-[10px] text-emerald-500">دکوراتیو</span>
+              </a>
+            </div>
+          </div>
+
+          <a href="#contact" class="block py-2 text-slate-800 dark:text-slate-100 hover:text-brand">
+            تماس با ما
+          </a>
+
+          <a
+            href="#contact"
+            class="mt-3 block text-center text-[11px] border border-brand/80 rounded-full px-3 py-1.5 bg-brand text-slate-900 hover:bg-brand-soft"
+          >
+            درخواست مشاوره تابلو
+          </a>
+        </nav>
+      </div>
+    </div>
+  </div>
+
+
+</header>
+
+
+
+
+<main class="">
+
+   
+      <!-- HERO -->
+ 
+<!-- HERO حرفه‌ای – نئون + قبل/بعد + انتخاب نوع تابلو -->
+<section
+  id="hero"
+  class="hero-pro min-h-[92vh] flex items-center py-10 md:py-16"
+>
+  <!-- بک‌گراند و گرید -->
+  <div class="hero-pro-bg"></div>
+  <div class="hero-pro-grid"></div>
+
+  <div
+    class="page-container relative grid md:grid-cols-2 gap-12 lg:gap-20 items-center z-[1]"
+  >
+    <!-- ستون متن -->
+    <div
+      class="space-y-5 relative z-[2]"
+      data-aos="fade-up"
+      data-aos-duration="900"
+    >
+      <span class="hero-pro-badge">
+        <span
+          class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"
+        ></span>
+        طراحی و اجرای سردرب حرفه‌ای برای برندهای شهری
+      </span>
+
+      <h1
+        class="text-3xl md:text-[38px] lg:text-[42px] font-semibold leading-relaxed"
+      >
+        سردرب فروشگاه شما
+        <span class="block text-emerald-400">
+          فقط یک تابلو نیست؛
+        </span>
+        <span class="block">
+          نقطهٔ آغاز تجربهٔ برند شماست.
+        </span>
+      </h1>
+
+      <p
+        class="text-[13px] md:text-sm text-slate-200/90 leading-relaxed max-w-lg"
+      >
+        در تابلو‌سازی هخامنش، قبل از ساخت، سردرب شما روی نمای واقعی
+        مغازه شبیه‌سازی می‌شود. مدل تابلو، رنگ نور و ابعاد حروف را طوری
+        تنظیم می‌کنیم که در شب و روز، در شلوغ‌ترین خیابان‌ها هم واضح،
+        خوانا و متمایز باشد.
+      </p>
+
+      <div class="flex flex-wrap gap-3 text-[11px] md:text-xs">
+        <a
+          href="#contact"
+          class="px-4 py-2.5 rounded-full bg-emerald-500 text-slate-950 font-semibold
+                 hover:scale-105 active:scale-95 transition-transform"
+        >
+          شروع طراحی سردرب شما
+        </a>
+
+        <a
+          href="#projects"
+          class="px-4 py-2.5 rounded-full border border-slate-600
+                 text-slate-100
+                 hover:border-emerald-400 hover:text-emerald-200 transition-colors"
+        >
+          دیدن نمونه‌کارهای اجرا شده
+        </a>
+      </div>
+
+      <!-- 🔁 سوئیچر نوع تابلو -->
+      <div
+        id="heroSignTypeSwitch"
+        class="hero-pro-type-switch"
+      >
+        <button
+          type="button"
+          class="hero-pro-type-btn hero-pro-type-btn--active"
+          data-sign-type="channel"
+        >
+          تابلو چلنیوم (سردرب)
+        </button>
+        <button
+          type="button"
+          class="hero-pro-type-btn"
+          data-sign-type="neon"
+        >
+          تابلو نئون فلکسی
+        </button>
+        <button
+          type="button"
+          class="hero-pro-type-btn"
+          data-sign-type="steel"
+        >
+          تابلو استیل لوکس
+        </button>
+        <button
+          type="button"
+          class="hero-pro-type-btn"
+          data-sign-type="guide"
+        >
+          تابلو راهنما / طبقات
+        </button>
+      </div>
+
+      <div class="mt-2 flex flex-wrap gap-3 text-[11px]">
+        <div class="hero-pro-stat">
+          <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full"></span>
+          بیش از ۲۵۰ پروژه سردرب در تهران، کرج و شهرهای اطراف
+        </div>
+        <div class="hero-pro-stat">
+          <span class="w-1.5 h-1.5 bg-cyan-400 rounded-full"></span>
+          طراحی اختصاصی براساس هویت بصری و رنگ سازمانی برند شما
+        </div>
+      </div>
+    </div>
+
+    <!-- ستون ماکت سردرب + اسلایدر -->
+    <div
+      class="relative z-[2]"
+      data-aos="fade-left"
+      data-aos-duration="900"
+    >
+      <!-- دود / هاله نور -->
+      <div class="hero-pro-smoke" aria-hidden="true"></div>
+
+      <div class="hero-pro-shell max-w-xl mx-auto">
+        <div class="hero-pro-sign-wrap">
+          <!-- هدر کوچک کارت -->
+          <div
+            class="flex items-center justify-between mb-3 text-[11px] text-slate-300"
+          >
+            <span>پیش‌نمایش سردرب روی نمای واقعی مغازه</span>
+            <span class="flex items-center gap-1">
+              <span
+                class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"
+              ></span>
+              نور شب
+            </span>
+          </div>
+
+          <!-- کارت سه‌بعدی -->
+          <div class="hero-pro-sign-card">
+            <div class="hero-pro-sign-photo">
+              <!-- تصویر دمو از Unsplash -->
+              <img
+                src="https://images.unsplash.com/photo-1737350732396-0e33c878ada0?auto=format&fit=crop&w=1400&q=80"
+                alt="نمای مغازه برای پیش‌نمایش طراحی سردرب تابلو هخامنش"
+              />
+
+              <!-- پوشش عمومی -->
+              <div class="hero-pro-sign-photo-base-overlay"></div>
+
+              <!-- 🔁 برچسب نوع تابلو روی کارت -->
+              <div id="heroSignTypePill" class="hero-pro-type-pill">
+                <span
+                  class="w-1.5 h-1.5 bg-emerald-400 rounded-full"
+                ></span>
+                <span>تابلو چلنیوم سردرب</span>
+              </div>
+
+              <!-- لایه AFTER که با اسلایدر باز می‌شود -->
+              <div id="heroSignLayer" class="hero-pro-sign-layer">
+                <div class="hero-pro-sign-after">
+                  <!-- پلیت نئون -->
+                  <div class="hero-pro-sign-panel">
+                    <div class="text-center">
+                      <div class="hero-pro-sign-text">HXM</div>
+                      <div class="hero-pro-sign-sub">
+                        SIGN&nbsp;STUDIO
+                      </div>
+                    </div>
+
+                    <!-- خط نور جارویی -->
+                    <div class="hero-pro-sweep"></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- لایه باران / رفلکشن پایین تصویر -->
+              <div class="hero-pro-rain" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- بازتاب روی زمین -->
+          <div class="hero-pro-ground" aria-hidden="true"></div>
+
+          <!-- اسلایدر قبل/بعد -->
+          <div class="hero-pro-slider-wrap">
+            <div class="hero-pro-slider-labels">
+              <span>قبل از نصب تابلو</span>
+              <span>بعد از نصب تابلو</span>
+            </div>
+            <input
+              id="heroSlider"
+              type="range"
+              min="0"
+              max="100"
+              value="100"
+              class="hero-pro-slider"
+              aria-label="مقایسه قبل و بعد از نصب تابلو"
+            />
+          </div>
+
+          <!-- 🔁 مشخصات کوتاه (داینامیک) -->
+          <div
+            class="mt-3 grid grid-cols-3 gap-2 text-[10px] text-slate-200"
+          >
+            <div
+              class="rounded-xl border border-slate-700 bg-slate-900/90 px-2 py-2 text-center"
+            >
+              <div class="text-[9px] text-slate-400 mb-0.5">
+                نوع تابلو
+              </div>
+              <div
+                id="heroSpecType"
+                class="font-medium text-emerald-300"
+              >
+                حروف برجسته چلنیوم
+              </div>
+            </div>
+
+            <div
+              class="rounded-xl border border-slate-700 bg-slate-900/90 px-2 py-2 text-center"
+            >
+              <div class="text-[9px] text-slate-400 mb-0.5">
+                محل نصب
+              </div>
+              <div
+                id="heroSpecLocation"
+                class="font-medium text-emerald-300"
+              >
+                سردرب مغازه در خیابان اصلی
+              </div>
+            </div>
+
+            <div
+              class="rounded-xl border border-slate-700 bg-slate-900/90 px-2 py-2 text-center"
+            >
+              <div class="text-[9px] text-slate-400 mb-0.5">
+                پیش‌نمایش
+              </div>
+              <div
+                id="heroSpecPreview"
+                class="font-medium text-emerald-300"
+              >
+                نور شب / روز
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 🔁 توضیح داینامیک کوتاه زیر کارت -->
+      <p
+        id="heroSignShortDesc"
+        class="mt-3 text-[11px] text-slate-300 leading-relaxed px-1 max-w-xl"
+      >
+        این پیش‌نمایش برای تابلو چلنیوم سردرب مناسب فروشگاه‌ها و برندهای
+        خیابان‌های اصلی شهر است. قبل از ساخت، این تصویر برای شما ارسال
+        می‌شود تا نور و ابعاد را تایید کنید.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- خدمات -->
+<!-- خدمات هخامنش -->
+<section id="services" class="services-section">
+  <div class="page-container">
+    <!-- هدر بخش -->
+    <div data-aos="fade-up" data-aos-duration="700">
+      <span class="services-header-eyebrow">
+        خدمات تابلو سازی هخامنش
+      </span>
+      <h2 class="services-title">
+        از تابلو سردرب تا دکور نئونی، همه‌چیز برای دیده‌شدن برند شما
+      </h2>
+      <p class="services-sub">
+        برای هر نوع کسب‌وکار، یک راه‌حل اختصاصی داریم؛ از تابلوهای لوکس استیل و کریستالی
+        تا نئون‌های اینستاگرامی و تابلوهای راهنمای حرفه‌ای برای مجتمع‌های اداری و تجاری.
+      </p>
+    </div>
+
+    <!-- گرید کارت‌ها -->
+    <div class="service-grid">
+      <!-- تابلو چلنیوم -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="0"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: حروف برجسته -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="3.5" y="6" width="7" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="13.5" y="6" width="7" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M4 9.5h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M14 9.5h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو چلنیوم</h3>
+        <p class="service-desc">
+          حروف برجسته‌ی مدرن با نور یکنواخت و لبه‌های تمیز؛ مناسب سردرب مغازه‌ها، گالری‌ها و برندهای شهری.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            سردرب فروشگاه
+          </span>
+          <span>چلنیوم، دوبل، فول‌نور</span>
+        </div>
+      </article>
+
+      <!-- تابلو نئون -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="60"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: نئون / موج نور -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <path d="M4 14c1.5-2.5 3-3.5 4.5-1s3 1.5 4.5-1 3-3.5 4.5-1"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="6" cy="7" r="1" fill="currentColor"/>
+            <circle cx="18" cy="17" r="1" fill="currentColor"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو نئون</h3>
+        <p class="service-desc">
+          نئون‌های مدرن با مصرف پایین؛ مناسب کافه‌ها، سالن‌های زیبایی و فضاهای اینستاگرامی که باید در عکس و ویدیو بدرخشند.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            فضای داخلی / دکور
+          </span>
+          <span>نئون فلکسی، RGB</span>
+        </div>
+      </article>
+
+      <!-- تابلو کامپوزیت -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="120"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: نمای فریم‌دار -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="5" width="16" height="14" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <rect x="7" y="8" width="10" height="8" rx="0.8" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو کامپوزیت</h3>
+        <p class="service-desc">
+          ترکیب نمای کامپوزیت و حروف برجسته؛ انتخاب حرفه‌ای برای یکپارچه‌سازی نمای ساختمان و سردرب فروشگاه.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            نمای کامل
+          </span>
+          <span>کامپوزیت + حروف برجسته</span>
+        </div>
+      </article>
+
+      <!-- تابلو ترموود -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="180"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: چوب / خطوط -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="5" y="5" width="14" height="14" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M8 7v10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M12 7v10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M16 7v10" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو ترموود</h3>
+        <p class="service-desc">
+          ترکیب چوب ترموود طبیعی با حروف برجسته؛ گزینه‌ای گرم و چشم‌نواز برای کافه‌ها، بوتیک‌ها و فضاهای خاص.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            سبک گرم و طبیعی
+          </span>
+          <span>ترموود + حروف</span>
+        </div>
+      </article>
+
+      <!-- تابلو استیل -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="240"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: فلز / انعکاس -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="5" y="6" width="14" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M7 9h4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M13 9h4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M8 13h3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+            <path d="M13 13h3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو استیل</h3>
+        <p class="service-desc">
+          حروف استیل براق یا مات برای فضاهای لوکس، لابی ساختمان‌ها، دفاتر مرکزی و برندهای پریمیوم.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            لوکس
+          </span>
+          <span>طلایی، نقره‌ای، رزگلد</span>
+        </div>
+      </article>
+
+      <!-- تابلو لایت‌باکس -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="300"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: جعبه نور -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <rect x="4.5" y="6" width="15" height="12" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M6.5 9h11" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M6.5 13h7" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو لایت‌باکس</h3>
+        <p class="service-desc">
+          جعبه نور پارچه‌ای یا کلاسیک، مناسب فضاهای داخلی، مراکز خرید و سردرب‌هایی که نیاز به خوانایی بالا در شب دارند.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            جعبه نور
+          </span>
+          <span>پارچه‌ای، فریم‌لس</span>
+        </div>
+      </article>
+
+      <!-- تابلو راهنما -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="360"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: فلش راهنما -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <path d="M7 7h7.5L17 9.5 14.5 12H7V7Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M17 14H9.5L7 16.5 9.5 19H17v-5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو راهنما و طبقات</h3>
+        <p class="service-desc">
+          تابلوهای راهنما، طبقات و مسیر‌یابی برای مجتمع‌های تجاری، اداری و درمانی؛ با خوانایی بالا و طراحی یکپارچه.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            راه‌یابی حرفه‌ای
+          </span>
+          <span>طبقات، فضاهای مشترک</span>
+        </div>
+      </article>
+
+      <!-- تابلو نقشه جهان + سایر خدمات -->
+      <article
+        class="service-card"
+        data-aos="fade-up"
+        data-aos-delay="420"
+      >
+        <div class="service-icon-wrap">
+          <!-- آیکن: نقشه جهان -->
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="7" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M9 8c.5 1 .5 2 0 3s.5 2 1.5 2.5S13 15 14 16" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M9 10h6" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="service-title">تابلو نقشه جهان و دکور خاص</h3>
+        <p class="service-desc">
+          طراحی نقشه جهان، تابلوهای دکوری و تابلوهای خاص مانند وکیوم، کریستالی، الماسی، فلکسی فیس و لاس‌وگاسی.
+        </p>
+        <div class="service-meta">
+          <span class="service-tag">
+            <span class="service-badge-dot"></span>
+            دکور مدیریتی / خاص
+          </span>
+          <span>و سایر تابلوهای تخصصی</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+ <!-- نمونه‌کارهای شاخص هخامنش -->
+<section id="portfolio" class="portfolio-section">
+  <div class="page-container">
+    <div class="portfolio-shell p-5 md:p-7 lg:p-8">
+      <div class="grid lg:grid-cols-[0.9fr_minmax(0,1.3fr)] gap-8 lg:gap-10 items-start">
+        
+        <!-- ستون راست: متن و توضیحات -->
+        <div data-aos="fade-up" data-aos-duration="700">
+          <span class="portfolio-header-eyebrow">
+            نمونه‌کارهای منتخب هخامنش
+          </span>
+          <h2 class="portfolio-title">
+            تابلوهایی که در شب<br class="hidden sm:inline" />
+            برند شما را از خیابان جدا می‌کنند.
+          </h2>
+          <p class="portfolio-sub">
+            بخشی از اجراهای واقعی روی سردرب فروشگاه‌ها و مجموعه‌های تجاری.
+            آنچه می‌بینید، تابلوهایی است که همین حالا در خیابان‌های شهر روشن‌اند
+            و برای صاحب‌کسب‌وکارها مشتری جذب می‌کنند.
+          </p>
+
+          <div class="portfolio-stats">
+            <div class="portfolio-stat-chip">
+              <span class="portfolio-stat-dot"></span>
+              <span>بیش از ۲۵۰ سردرب اجرا شده</span>
+            </div>
+            <div class="portfolio-stat-chip">
+              <span class="portfolio-stat-dot"></span>
+              <span>پوشش: تهران، کرج، شهریار و حومه</span>
+            </div>
+            <div class="portfolio-stat-chip">
+              <span class="portfolio-stat-dot"></span>
+              <span>طراحی اختصاصی براساس هویت برند</span>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-3 text-[11px] md:text-xs">
+            <a href="#contact"
+               class="px-4 py-2.5 rounded-full bg-emerald-500 text-slate-950 font-semibold
+                      hover:scale-105 active:scale-95 transition-transform">
+              درخواست بازدید و مشاوره برای سردرب
+            </a>
+            <a href="#projects"
+               class="px-4 py-2.5 rounded-full border border-slate-300 dark:border-slate-600
+                      text-slate-800 dark:text-slate-100
+                      hover:border-emerald-400 hover:text-emerald-300 transition-colors">
+              دیدن همهٔ نمونه‌کارها
+            </a>
+          </div>
+        </div>
+
+        <!-- ستون چپ: گرید خلاقانه تصاویر -->
+        <div
+          class="portfolio-grid mt-4 lg:mt-0"
+          data-aos="fade-left"
+          data-aos-duration="800"
+        >
+          <!-- در موبایل 2 ستونه، در تبلت 3، در دسکتاپ 6 ستون -->
+          <!-- سطر اول — آیتم بزرگ -->
+          <div class="portfolio-item sm:col-span-2 lg:col-span-3 lg:row-span-2">
+            <div class="portfolio-image-wrap aspect-[4/3]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1189-900x600.jpg"
+                alt="نمونه تابلو سردرب فروشگاه - تابلو سازی هخامنش"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    سردرب فروشگاه – چلنیوم نور مخفی
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    ترکیب حروف برجسته چلنیوم با نورپردازی خطی، طراحی‌شده برای خوانایی بالا در شب.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      <span class="portfolio-tag-dot"></span>
+                      سردرب مغازه
+                    </span>
+                    <span class="portfolio-tag">
+                      چلنیوم + نور خطی
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سطر اول/دوم — آیتم متوسط -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-3">
+            <div class="portfolio-image-wrap aspect-[4/3]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1190-900x600.jpg"
+                alt="تابلو فروشگاهی با حروف برجسته - هخامنش"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    حروف برجسته با پس‌زمینه تیره
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    طراحی با کنتراست بالا برای دیده‌شدن در تضاد نور روز و نور محیط.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      <span class="portfolio-tag-dot"></span>
+                      حروف برجسته
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- آیتم بعدی -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-2">
+            <div class="portfolio-image-wrap aspect-[4/3]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1196-900x600.jpg"
+                alt="تابلو فروشگاهی – طراحی مدرن"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    اجرای تابلو روی نمای کامپوزیت
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    ست کردن ابعاد تابلو با خطوط نمای کامپوزیت برای جلوه‌ی یکپارچه.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      نمای کامپوزیت
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- آیتم بعدی -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-2">
+            <div class="portfolio-image-wrap aspect-[4/3]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1194-900x600.jpg"
+                alt="تابلو سردرب با نورپردازی خطی - هخامنش"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    نور خطی روی لبه تابلو
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    استفاده از نور خطی برای ایجاد حاشیه نوری نرم و چشم‌نواز.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      نور خطی
+                    </span>
+                    <span class="portfolio-tag">
+                      سردرب
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- آیتم بعدی -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-2">
+            <div class="portfolio-image-wrap aspect-[4/3]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1199-900x600.jpg"
+                alt="تابلو فروشگاه با حروف برجسته و نور پس‌زمینه"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    تابلو با نور پس‌زمینه نرم
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    طراحی مناسب محیط‌های شلوغ برای تمرکز نگاه روی نام برند.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      نور پس‌زمینه
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- آیتم بعدی -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-3">
+            <div class="portfolio-image-wrap aspect-[16/9]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1207-900x600.jpg"
+                alt="تابلو فروشگاه – ترکیب چند تابلو در یک نما"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    ترکیب چند تابلو در یک نما
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    طراحی هماهنگ برای چند کسب‌وکار در یک سردرب مشترک.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      چند برند در یک نما
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- آیتم آخر -->
+          <div class="portfolio-item sm:col-span-1 lg:col-span-3">
+            <div class="portfolio-image-wrap aspect-[16/9]">
+              <img
+                src="https://thakhamanesh.com/wp-content/uploads/2023/11/IMG_1209-900x600.jpg"
+                alt="تابلو فروشگاهی – اجرای کامل سردرب"
+                loading="lazy"
+              />
+              <div class="portfolio-overlay">
+                <div class="portfolio-caption">
+                  <div class="portfolio-caption-title">
+                    اجرای کامل سردرب فروشگاهی
+                  </div>
+                  <div class="portfolio-caption-sub">
+                    از طراحی تا نصب نهایی، با تطبیق دقیق ابعاد تابلو و ورودی فروشگاه.
+                  </div>
+                  <div class="portfolio-caption-tags">
+                    <span class="portfolio-tag">
+                      طراحی تا نصب
+                    </span>
+                    <span class="portfolio-tag">
+                      پروژه کامل
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div> <!-- /portfolio-grid -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+
+  <!-- AOS Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      once: true,
+      offset: 60,
+      duration: 600
+    });
+  </script>
+
+  <!-- اسکریپت‌های خودت -->
+ <script src="./js/main.js"></script>
+</body>
+</html>

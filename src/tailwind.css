@@ -1,0 +1,722 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* IRANSansX Variable Font */
+@font-face {
+  font-family: "IRANSansXV";
+  src:
+    url("../src/assets/fonts/IRANSansXV.woff2") format("woff2-variations"),
+    url("../src/assets/fonts/IRANSansXV.woff2") format("woff2"),
+    url("../src/assets/fonts/IRANSansXV.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  html {
+    font-family: "IRANSansXV", system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-50;
+  }
+
+  a {
+    @apply transition-colors duration-200;
+  }
+}
+
+@layer components {
+  /* کانتینر عمومی صفحه – فاصله کناری کم */
+  .page-container {
+    @apply w-full max-w-6xl mx-auto px-2 sm:px-3;
+  }
+
+  /* ناوبار اصلی در حالت عادی (زیر تاپ‌بار) */
+  .nav-shell {
+    @apply w-full bg-white/80 dark:bg-slate-900/70
+           border-b border-slate-200/50 dark:border-slate-800/60
+           backdrop-blur-sm
+           transition-all duration-300;
+  }
+
+  /* ناوبار وقتی اسکرول شده و فیکس می‌شود */
+  .nav-fixed {
+    @apply fixed top-0 inset-x-0
+           bg-white/90 dark:bg-slate-900/90
+           backdrop-blur-xl
+           shadow-md shadow-slate-200/60 dark:shadow-black/60
+           z-[60];
+  }
+
+  /* حالت اولیه برای انیمیشن ظاهر شدن منو در لحظه فیکس شدن */
+  .nav-floating-enter {
+    @apply -translate-y-3 opacity-0;
+  }
+
+  .nav-floating-active {
+    @apply translate-y-0 opacity-100;
+  }
+
+  /* زیرمنو (dropdown) – شیشه‌ای + انیمیشن جذاب */
+  .dropdown-panel {
+    @apply absolute right-0 mt-2 w-44 rounded-xl
+           border border-slate-200/80 dark:border-slate-700/80
+           bg-white/95 dark:bg-slate-900/95
+           backdrop-blur-md
+           shadow-lg shadow-slate-200/60 dark:shadow-black/60
+           origin-top
+           opacity-0 scale-95 -translate-y-1 invisible
+           transition-all duration-200;
+  }
+
+  .group:hover .dropdown-panel {
+    @apply opacity-100 scale-100 translate-y-0 visible;
+  }
+
+  /* منوی موبایل: اوورلی + پنل کشویی از راست */
+  .mobile-menu-overlay {
+    @apply fixed inset-0 z-[80]
+           bg-black/40 dark:bg-black/50
+           backdrop-blur-sm
+           opacity-0 pointer-events-none
+           transition-opacity duration-200;
+  }
+
+  .mobile-menu-overlay-open {
+    @apply opacity-100 pointer-events-auto;
+  }
+
+  .mobile-menu-panel {
+    @apply w-72 max-w-[80%] h-full
+           bg-white dark:bg-slate-900
+           border-l border-slate-200/60 dark:border-slate-800/60
+           shadow-xl shadow-slate-900/40
+           transform translate-x-full
+           transition-transform duration-300;
+  }
+
+  .mobile-menu-panel-open {
+    @apply translate-x-0;
+  }
+
+
+  .hero-pro {
+    @apply relative overflow-hidden bg-slate-950 text-slate-50;
+  }
+
+  .hero-pro-bg {
+    @apply absolute inset-0;
+    background:
+      radial-gradient(circle at 0% 0%, rgba(18, 68, 83, 0.55), transparent 55%),
+      radial-gradient(circle at 100% 100%, rgba(16, 185, 129, 0.45), transparent 55%),
+      radial-gradient(circle at 50% 20%, rgba(34, 197, 94, 0.25), transparent 60%),
+      radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 1), rgba(15, 23, 42, 1));
+    animation: heroBgShift 18s ease-in-out infinite alternate;
+  }
+
+  .hero-pro-grid {
+    @apply absolute inset-0 opacity-15;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.28) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, black 0%, transparent 85%);
+  }
+
+  @keyframes heroBgShift {
+    0% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(-8px, -10px, 0) scale(1.03);
+    }
+    100% {
+      transform: translate3d(6px, 8px, 0) scale(1.04);
+    }
+  }
+  .hero-pro {
+    @apply relative overflow-hidden bg-slate-950 text-slate-50;
+  }
+
+  .hero-pro-bg {
+    @apply absolute inset-0;
+    background:
+      radial-gradient(circle at 0% 0%, rgba(18, 68, 83, 0.55), transparent 55%),
+      radial-gradient(circle at 100% 100%, rgba(16, 185, 129, 0.45), transparent 55%),
+      radial-gradient(circle at 50% 20%, rgba(34, 197, 94, 0.25), transparent 60%),
+      radial-gradient(circle at 50% 100%, rgba(15, 23, 42, 1), rgba(15, 23, 42, 1));
+    animation: heroBgShift 18s ease-in-out infinite alternate;
+  }
+
+  .hero-pro-grid {
+    @apply absolute inset-0 opacity-15;
+    background-image:
+      linear-gradient(to right, rgba(148, 163, 184, 0.28) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(148, 163, 184, 0.22) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: linear-gradient(to bottom, black 0%, transparent 85%);
+  }
+
+  @keyframes heroBgShift {
+    0% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+    50% {
+      transform: translate3d(-8px, -10px, 0) scale(1.03);
+    }
+    100% {
+      transform: translate3d(6px, 8px, 0) scale(1.04);
+    }
+  }
+
+
+  .hero-pro-shell {
+    @apply relative bg-slate-900/85
+           border border-slate-700/80
+           backdrop-blur-xl rounded-3xl
+           shadow-2xl shadow-emerald-500/25;
+  }
+
+  .hero-pro-badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full
+           border border-emerald-400/60 bg-emerald-500/10 text-[11px]
+           text-emerald-100;
+  }
+
+  .hero-pro-stat {
+    @apply flex items-center gap-2 px-3 py-1.5 rounded-full
+           bg-slate-900/80 border border-slate-700/80
+           text-[11px] text-slate-100;
+  }
+
+  /* دود / هاله نور */
+  .hero-pro-smoke {
+    @apply pointer-events-none absolute inset-0;
+  }
+
+  .hero-pro-smoke::before,
+  .hero-pro-smoke::after {
+    content: "";
+    position: absolute;
+    border-radius: 999px;
+    filter: blur(28px);
+    opacity: 0.35;
+    mix-blend-mode: screen;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.6), transparent 60%);
+  }
+
+  .hero-pro-smoke::before {
+    width: 220px;
+    height: 220px;
+    bottom: -40px;
+    left: -40px;
+    animation: heroSmokeDrift 16s ease-in-out infinite;
+  }
+
+  .hero-pro-smoke::after {
+    width: 260px;
+    height: 260px;
+    top: -60px;
+    right: -60px;
+    animation: heroSmokeDrift 18s ease-in-out infinite reverse;
+  }
+
+  @keyframes heroSmokeDrift {
+    0%   { transform: translate3d(0, 0, 0) scale(1); }
+    50%  { transform: translate3d(18px, -12px, 0) scale(1.08); }
+    100% { transform: translate3d(0, 0, 0) scale(1); }
+  }
+
+  /* باران / رفلکشن پایین تصویر */
+  .hero-pro-rain {
+    @apply pointer-events-none absolute inset-x-0 bottom-0 h-24;
+    background:
+      linear-gradient(to top, rgba(15,23,42,0.95), transparent),
+      repeating-linear-gradient(
+        to bottom,
+        rgba(148, 163, 184, 0.22),
+        rgba(148, 163, 184, 0.22) 1px,
+        transparent 3px,
+        transparent 6px
+      );
+    mix-blend-mode: soft-light;
+    opacity: 0.45;
+    animation: heroRainFall 14s linear infinite;
+  }
+
+  @keyframes heroRainFall {
+    0%   { background-position-y: 0; }
+    100% { background-position-y: 200px; }
+  }
+
+  /* کارت اصلی سردرب + سه‌بعدی */
+  .hero-pro-sign-wrap {
+    @apply relative px-5 pt-5 pb-7 overflow-visible;
+  }
+
+  .hero-pro-sign-card {
+    @apply relative rounded-3xl overflow-hidden
+           bg-slate-900 border border-slate-700/80;
+    transform: perspective(1100px) rotateY(-14deg) rotateX(4deg);
+    animation: heroProFloat 9s ease-in-out infinite;
+  }
+
+  @keyframes heroProFloat {
+    0%   { transform: perspective(1100px) rotateY(-14deg) rotateX(4deg) translateY(0); }
+    50%  { transform: perspective(1100px) rotateY(-11deg) rotateX(3deg) translateY(-10px); }
+    100% { transform: perspective(1100px) rotateY(-14deg) rotateX(4deg) translateY(0); }
+  }
+
+  .hero-pro-sign-photo {
+    @apply relative w-full h-56 md:h-64 lg:h-72 overflow-hidden;
+  }
+
+  .hero-pro-sign-photo img {
+    @apply w-full h-full object-cover;
+    filter: saturate(1.05) contrast(1.05);
+  }
+
+  .hero-pro-sign-photo-base-overlay {
+    @apply absolute inset-0 bg-gradient-to-t
+           from-black/85 via-black/35 to-transparent;
+  }
+
+  /* لایه AFTER (تابلو نئون) با اسلایدر */
+  .hero-pro-sign-layer {
+    position: absolute;
+    inset: 0;
+    --slider: 100%;
+  }
+
+  .hero-pro-sign-after {
+    position: absolute;
+    inset: 0;
+    width: var(--slider, 100%);
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  /* پلیت نئون */
+  .hero-pro-sign-panel {
+    @apply absolute inset-x-6 top-8
+           rounded-2xl bg-slate-950/95
+           border border-emerald-400/85
+           flex items-center justify-center px-8 py-4;
+    box-shadow:
+      0 0 35px rgba(16, 185, 129, 0.95),
+      0 0 80px rgba(45, 212, 191, 0.9);
+    animation: heroNeonIntro 1.8s ease-out forwards;
+  }
+
+  .hero-pro-sign-text {
+    @apply text-2xl md:text-[28px]
+           tracking-[0.35em] uppercase text-emerald-200;
+    text-shadow:
+      0 0 14px rgba(52, 211, 153, 1),
+      0 0 32px rgba(45, 212, 191, 0.95),
+      0 0 70px rgba(34, 211, 238, 0.75);
+  }
+
+  .hero-pro-sign-sub {
+    @apply mt-1 text-[10px] tracking-[0.3em] text-slate-300/85;
+  }
+
+  /* انیمیشن روشن شدن نئون */
+  @keyframes heroNeonIntro {
+    0% {
+      opacity: 0;
+      filter: brightness(0.2);
+    }
+    30% {
+      opacity: 1;
+      filter: brightness(1.2);
+    }
+    45% {
+      opacity: 0.4;
+      filter: brightness(0.4);
+    }
+    60% {
+      opacity: 1;
+      filter: brightness(1.3);
+    }
+    100% {
+      opacity: 1;
+      filter: brightness(1);
+    }
+  }
+
+  /* خط جارویی نور روی تابلو */
+  .hero-pro-sweep {
+    position: absolute;
+    top: 25%;
+    height: 150%;
+    width: 20%;
+    background: linear-gradient(
+      to right,
+      transparent,
+      rgba(250, 250, 250, 0.5),
+      rgba(52, 211, 153, 0.7),
+      transparent
+    );
+    filter: blur(5px);
+    animation: heroSweep 5.2s ease-in-out infinite;
+  }
+
+  @keyframes heroSweep {
+    0%   { transform: translateX(-140%); opacity: 0; }
+    15%  { opacity: 0.9; }
+    50%  { transform: translateX(5%); opacity: 0.7; }
+    90%  { opacity: 0; }
+    100% { transform: translateX(140%); opacity: 0; }
+  }
+
+  .hero-pro-ground {
+    @apply mt-5 h-10 rounded-full
+           bg-gradient-to-r from-emerald-500/30 via-cyan-500/20 to-transparent
+           blur-2xl;
+  }
+
+  /* اسلایدر قبل/بعد */
+  .hero-pro-slider-wrap {
+    @apply mt-4 flex flex-col gap-1.5;
+  }
+
+  .hero-pro-slider-labels {
+    @apply flex justify-between text-[10px] text-slate-400;
+  }
+
+  .hero-pro-slider {
+    @apply w-full appearance-none bg-transparent cursor-pointer;
+  }
+
+  .hero-pro-slider::-webkit-slider-runnable-track {
+    height: 3px;
+    background: linear-gradient(to left, #22c55e, #0f172a);
+    border-radius: 999px;
+  }
+
+  .hero-pro-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    margin-top: -7px;
+    border-radius: 999px;
+    background: #a7f3d0;
+    border: 2px solid #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+  }
+
+  .hero-pro-slider::-moz-range-track {
+    height: 3px;
+    background: linear-gradient(to left, #22c55e, #0f172a);
+    border-radius: 999px;
+  }
+
+  .hero-pro-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    background: #a7f3d0;
+    border: 2px solid #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+  }
+ 
+  .hero-pro-type-switch {
+    @apply mt-4 flex flex-wrap gap-2 text-[11px];
+  }
+
+  .hero-pro-type-btn {
+    @apply px-3 py-1.5 rounded-full
+           border border-slate-600/80
+           bg-slate-900/60
+           text-slate-200/80
+           hover:border-emerald-400 hover:text-emerald-200 hover:bg-slate-900/90
+           transition;
+  }
+
+  .hero-pro-type-btn--active {
+    @apply border-emerald-400 bg-emerald-500/15 text-emerald-200;
+  }
+
+  /* برچسب کوچک روی خود تابلو */
+  .hero-pro-type-pill {
+    @apply absolute top-3 left-4
+           px-2.5 py-1 rounded-full
+           text-[10px]
+           bg-black/70 text-emerald-200
+           border border-emerald-400/80
+           flex items-center gap-1;
+  }
+   /* سوئیچر نوع تابلو */
+  .hero-pro-type-switch {
+    @apply mt-4 flex flex-wrap gap-2 text-[11px];
+  }
+
+  .hero-pro-type-btn {
+    @apply px-3 py-1.5 rounded-full
+           border border-slate-600/80
+           bg-slate-900/60
+           text-slate-200/80
+           hover:border-emerald-400 hover:text-emerald-200 hover:bg-slate-900/90
+           transition;
+  }
+
+  .hero-pro-type-btn--active {
+    @apply border-emerald-400 bg-emerald-500/15 text-emerald-200;
+  }
+
+  /* برچسب کوچک روی خود تابلو */
+  .hero-pro-type-pill {
+    @apply absolute top-3 left-4
+           px-2.5 py-1 rounded-full
+           text-[10px]
+           bg-black/70 text-emerald-200
+           border border-emerald-400/80
+           flex items-center gap-1;
+  }
+ 
+  .services-section {
+    @apply py-12 md:py-16 border-t border-slate-200/70 dark:border-slate-800/80
+           bg-slate-50 dark:bg-slate-950;
+  }
+
+  .services-header-eyebrow {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full
+           text-[11px]
+           bg-emerald-500/10 text-emerald-700 dark:text-emerald-200
+           border border-emerald-500/40;
+  }
+
+  .services-title {
+    @apply text-xl md:text-2xl font-semibold mt-3;
+  }
+
+  .services-sub {
+    @apply mt-2 text-[13px] md:text-sm text-slate-600 dark:text-slate-300 max-w-xl;
+  }
+
+  .service-grid {
+    @apply mt-8 grid gap-5
+           sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+  }
+
+  /* ❗ اینجا دیگه group رو توی @apply نذاشتیم */
+  .service-card {
+    @apply relative overflow-hidden
+           rounded-2xl px-4 py-4 md:px-5 md:py-5
+           border border-slate-200/80 dark:border-slate-800/80
+           bg-white/85 dark:bg-slate-900/85
+           backdrop-blur-md
+           shadow-[0_18px_40px_-24px_rgba(15,23,42,0.9)]
+           transition-transform duration-300
+           hover:-translate-y-1.5;
+  }
+
+  .service-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: radial-gradient(circle at 0% 0%,
+      rgba(16, 185, 129, 0.25),
+      transparent 55%);
+    transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+    transform: translate3d(-10px, -10px, 0);
+    pointer-events: none;
+  }
+
+  .service-card:hover::before {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .service-card:hover {
+    box-shadow:
+      0 18px 40px -20px rgba(16, 185, 129, 0.55),
+      0 0 0 1px rgba(15, 23, 42, 0.1);
+  }
+
+  .service-icon-wrap {
+    @apply w-10 h-10 rounded-xl
+           bg-emerald-500/10 dark:bg-emerald-400/10
+           flex items-center justify-center
+           ring-1 ring-emerald-500/40
+           mb-3
+           transition-transform duration-300;
+  }
+
+  /* این انیمیشن با کلاس group روی خود کارت فعال میشه */
+  .group:hover .service-icon-wrap {
+    @apply scale-110;
+  }
+
+  .service-icon {
+    @apply w-5 h-5 text-emerald-600 dark:text-emerald-300;
+  }
+
+  .service-title {
+    @apply text-sm font-semibold text-slate-900 dark:text-slate-50 mb-1;
+  }
+
+  .service-desc {
+    @apply text-[11px] leading-relaxed text-slate-600 dark:text-slate-300;
+  }
+
+  .service-meta {
+    @apply mt-3 flex items-center justify-between text-[11px]
+           text-slate-500 dark:text-slate-400;
+  }
+
+  .service-tag {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full
+           bg-slate-100 dark:bg-slate-800
+           text-[10px] text-slate-700 dark:text-slate-200;
+  }
+
+  .service-badge-dot {
+    @apply w-1.5 h-1.5 rounded-full bg-emerald-400;
+  }
+}
+
+
+@layer components {
+  .portfolio-section {
+    @apply py-14 md:py-16 border-t border-slate-200/70 dark:border-slate-800/80
+           bg-slate-50 dark:bg-slate-950;
+  }
+
+  .portfolio-shell {
+    @apply relative rounded-3xl
+           bg-white/80 dark:bg-slate-900/80
+           border border-slate-200/70 dark:border-slate-800/70
+           backdrop-blur-xl
+           shadow-[0_30px_80px_-40px_rgba(15,23,42,0.9)];
+  }
+
+  .portfolio-header-eyebrow {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full
+           text-[11px]
+           bg-emerald-500/10 text-emerald-700 dark:text-emerald-200
+           border border-emerald-500/40;
+  }
+
+  .portfolio-title {
+    @apply text-xl md:text-2xl font-semibold mt-3;
+  }
+
+  .portfolio-sub {
+    @apply mt-2 text-[13px] md:text-sm text-slate-600 dark:text-slate-300 max-w-md;
+  }
+
+  .portfolio-stats {
+    @apply mt-5 flex flex-wrap gap-3 text-[11px];
+  }
+
+  .portfolio-stat-chip {
+    @apply inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full
+           bg-slate-100/90 dark:bg-slate-800/90
+           text-slate-700 dark:text-slate-200
+           border border-slate-200/80 dark:border-slate-700/80;
+  }
+
+  .portfolio-stat-dot {
+    @apply w-1.5 h-1.5 rounded-full bg-emerald-500;
+  }
+
+  .portfolio-grid {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  @screen sm {
+    .portfolio-grid {
+      gap: 1rem;
+    }
+  }
+
+  @screen lg {
+    .portfolio-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 1.1rem;
+    }
+  }
+
+  .portfolio-item {
+    @apply relative overflow-hidden rounded-2xl
+           bg-slate-900/90
+           border border-slate-800/80
+           cursor-pointer;
+    box-shadow:
+      0 22px 45px -28px rgba(15, 23, 42, 0.95),
+      0 0 0 1px rgba(15, 23, 42, 0.8);
+  }
+
+  .portfolio-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 0% 0%, rgba(16,185,129,0.35), transparent 60%),
+      radial-gradient(circle at 100% 100%, rgba(8,47,73,0.8), transparent 55%);
+    transition: opacity 0.35s ease-out, transform 0.35s ease-out;
+    transform: translate3d(-10px, -10px, 0);
+  }
+
+  .portfolio-item:hover::before {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .portfolio-image-wrap {
+    @apply relative w-full h-full overflow-hidden;
+  }
+
+  .portfolio-image-wrap img {
+    @apply w-full h-full object-cover;
+    transition: transform 0.6s ease-out, filter 0.4s ease-out;
+    filter: saturate(1.05) contrast(1.05);
+  }
+
+  .portfolio-item:hover img {
+    transform: scale(1.06);
+    filter: saturate(1.15) contrast(1.1);
+  }
+
+  .portfolio-overlay {
+    @apply absolute inset-0
+           bg-gradient-to-t from-black/85 via-black/15 to-transparent
+           flex flex-col justify-end;
+  }
+
+  .portfolio-caption {
+    @apply p-3 md:p-3.5;
+  }
+
+  .portfolio-caption-title {
+    @apply text-[12px] md:text-[13px] font-semibold text-slate-50;
+  }
+
+  .portfolio-caption-sub {
+    @apply mt-0.5 text-[10px] text-slate-300/90;
+  }
+
+  .portfolio-caption-tags {
+    @apply mt-1.5 flex flex-wrap gap-1;
+  }
+
+  .portfolio-tag {
+    @apply inline-flex items-center gap-1 px-2 py-0.5 rounded-full
+           text-[9px] text-emerald-100
+           bg-emerald-500/15 border border-emerald-400/60;
+  }
+
+  .portfolio-tag-dot {
+    @apply w-1 h-1 rounded-full bg-emerald-300;
+  }
+}
